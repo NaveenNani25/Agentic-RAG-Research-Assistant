@@ -210,17 +210,6 @@ python main.py --papers-dir data/papers --topic "Retrieval-Augmented Generation 
 - Processing and analyzing research documents.
 - Generating research insights using AI.
 
-## 🔗 Original Project and Attribution
-
-This repository includes the `03-research-agent` project from:
-
-**Original Author:** Pranjali Srivastava
-
-**Original Repository:** https://github.com/pranjalisr/Applied-RAG-Systems
-
-This repository is maintained as a learning and portfolio project, with the intention of studying, understanding, and extending the existing implementation.
-
-Please refer to the original repository for its license and attribution requirements.
 
 ---
 
